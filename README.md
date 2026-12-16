@@ -94,7 +94,7 @@ Name	s
 5. Llegubo Kofi Owusu
 
 
-3. Individual Responsibilities
+ Individual Responsibilities
 
 Caleb Maajeg-Makuba — Team Leader
 
