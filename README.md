@@ -87,11 +87,11 @@ The goal is to reduce the time and effort required to mark objective examination
 2. Project Team
 
 Name	s
-Caleb Maajeg-Makuba	
-Kenneth Bear	
-Emmanuelyeboah Asare	
-Percy Norman	
-Llegubo Kofi Owusu
+1. Caleb Maajeg-Makuba
+2. Kenneth Bear	
+3. Emmanuelyeboah Asare	
+4. Percy Norman	
+5. Llegubo Kofi Owusu
 
 
 3. Individual Responsibilities
